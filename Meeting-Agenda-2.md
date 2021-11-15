@@ -1,5 +1,3 @@
-# Meeting Agenda 2
-<h1>Meeting Agenda</h1>
 <b>Date/Location: </b> 13-Nov-2021, Google Meet
 <h1>Information Updates/Reminders</h1>
 <ul>
