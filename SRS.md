@@ -166,7 +166,7 @@ The following error message will be displayed if valid information is not provid
 If a customer attempts to log in after completing the registration process, the confirmation will include a valid password and username. The error message will be if valid information is not provided.
  
 1. Invalid username, try again.
-  2. Invalid password, try again.  
+2. Invalid password, try again.  
 
 2. User as a grocery shop owner: The alternatives are also available on the homepage for shop owners to register grocery shop. Shop owners must register in the same way as customers do.
  
