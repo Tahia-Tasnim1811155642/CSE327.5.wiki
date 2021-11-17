@@ -5,7 +5,7 @@
 So, here is the Ubuntu installation link for Windows.</p>
 <p>Here is the link <a href="https://www.youtube.com/watch?v=X-DHaQLrBi8">Click Here</a></p>
 
-<p>2. Then, on Ubuntu, install PHP.So, here is the URL to install PHP on Ubutu.</p>
+<p>2. Then, on Ubuntu, install PHP.So, here is the link to install PHP on Ubutu.</p>
 <p>Here is the link <a href="https://www.youtube.com/watch?v=gaMO28wil34">Click Here.</a>Then, to ensure that php is installed, execute the command "php —version."</p>
 <p>3. Go to the project directory in Ubuntu command prompt and follow the instructions on this site for installing Phpdocumentor.</p>
-<p>Here is the link <a href="<p>Here is the link <a href="https://www.youtube.com/watch?v=X-DHaQLrBi8">Click Here</a></p>
+<p>Here is the link <a href="https://docs.phpdoc.org/3.0/guide/getting-started/installing.html">Click Here</a></p>
