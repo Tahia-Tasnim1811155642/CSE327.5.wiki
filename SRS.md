@@ -124,10 +124,10 @@ In this corona epidemic, we are constructing this web application to let people 
 <p>
 
 <h3>1. As an user I might be a customer or a shop owner.</h3> 
-I'd like to register on the website. In order for me to be able to purchase and sell items.
-<B>Confirmation/Acceptance:</B>
-• To sign up, I need an email address, a first and last name, a phone number, and a password. 
-• After receiving administrative verification, my sign up procedure will be complete. 
+<br>I'd like to register on the website. In order for me to be able to purchase and sell items.</br>
+<br><B>Confirmation/Acceptance:</B> </br>
+<br>• To sign up, I need an email address, a first and last name, a phone number, and a password.</br> 
+<br>• After receiving administrative verification, my sign up procedure will be complete.</br> 
 <h3>2. As an user I am a customer.</h3> 
 I'd want to look for shops that are closer to me. As a result, I'll be able to purchase my products as soon 
 as feasible. 
