@@ -128,7 +128,6 @@ I'd like to register on the website. In order for me to be able to purchase and 
 <B>Confirmation/Acceptance:</B>
 • To sign up, I need an email address, a first and last name, a phone number, and a password. 
 • After receiving administrative verification, my sign up procedure will be complete. 
-•
 <h3>2. As an user I am a customer.</h3> 
 I'd want to look for shops that are closer to me. As a result, I'll be able to purchase my products as soon 
 as feasible. 
