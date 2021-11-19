@@ -27,24 +27,25 @@ Date: 16/11/2021
 2 .    <b>Overall Description</b>.....................................................................................................................5<br>
 2.1	User Classes and Characteristics.......................................................................................................5<br>
 2.2	User needs.............................................................................................................................5<br>
-2.3	Operating Environment..................................................................................................................5<br>
-2.4     Constraints............................................................................................................................6<br>
-2.5	Assumptions............................................................................................................................6<br>
-3       <b>Requirements</b>...........................................................................................................................6<br>
-3.1	Functional Requirement.................................................................................................................6<br>
-3.1.1	User Registration......................................................................................................................6<br>
-3.1.2	Shop Registration and Shop page description............................................................................................7<br>
-3.1.3	Product CRUD operation.................................................................................................................7<br>
-3.1.4	Grocery Shop Searching Nearby..........................................................................................................7<br>
-3.1.5	Product Search.........................................................................................................................8<br>
-3.1.6	Add Product to the Shopping Cart and Wish List.........................................................................................8<br>
-3.1.7	Customers verification befor Product Delivey...........................................................................................8<br>
-3.1.8	Admin Module...........................................................................................................................8<br>
-3.2     <b>Non functional Requirements</b>............................................................................................................8<br>
-3.2.1	Security Requirements..................................................................................................................8<br>
-3.2.2	Performance Requirements...............................................................................................................9<br>
-3.2.3	Ethical Requirements...................................................................................................................9<br>
-3.2.4	Error Handling.........................................................................................................................9<br>
+2.3     User Stories...........................................................................................................................6<br>
+2.4	Operating Environment..................................................................................................................7<br>
+2.5     Constraints............................................................................................................................7<br>
+2.6	Assumptions............................................................................................................................8<br>
+3       <b>Requirements</b>...........................................................................................................................8<br>
+3.1	Functional Requirement.................................................................................................................8<br>
+3.1.1	User Registration......................................................................................................................8<br>
+3.1.2	Shop Registration and Shop page description............................................................................................9<br>
+3.1.3	Product CRUD operation.................................................................................................................9<br>
+3.1.4	Grocery Shop Searching Nearby..........................................................................................................9<br>
+3.1.5	Product Search.........................................................................................................................9<br>
+3.1.6	Add Product to the Shopping Cart and Wish List.........................................................................................9<br>
+3.1.7	Customers verification before Product Delivery........................................................................................10<br>
+3.1.8	Admin Module..........................................................................................................................10<br>
+3.2     <b>Non functional Requirements</b>...........................................................................................................10<br>
+3.2.1	Security Requirements.................................................................................................................10<br>
+3.2.2	Performance Requirements..............................................................................................................11<br>
+3.2.3	Ethical Requirements..................................................................................................................11<br>
+3.2.4	Error Handling........................................................................................................................11<br>
 </pre>
 </p>
 
@@ -117,9 +118,67 @@ First and foremost, the administrator will have complete control and knowledge o
 
 <h2>2.2 User Needs<h2>
 <p>
-In this corona epidemic, we are constructing this web application to let people conduct online grocery shopping without going out shopping, which will be fast and economical. First and foremost, customers should require the information before consuming anything from the system. Our Web application will include complete information on the product, including pricing, availability, and the actual store location. Searching for a Shop: Customers can search for a shop closer to them by entering their location. This will bring up all of the shop's details, including product availability. Customers can then place orders using their nearer shop personal id and product list. The customer has access to his personal information. Orders received by that customer up to this point will be displayed. Until now, orders in progress have been displayed. Once the order has been completed, the order will be immediately shifted to the received order. Customers can update his or her information. Customers can log out at any time.</p>   
+In this corona epidemic, we are constructing this web application to let people conduct online grocery shopping without going out shopping, which will be fast and economical. First and foremost, customers should require the information before consuming anything from the system. Our Web application will include complete information on the product, including pricing, availability, and the actual store location. Searching for a Shop: Customers can search for a shop closer to them by entering their location. This will bring up all of the shop's details, including product availability. Customers can then place orders using their nearer shop personal id and product list. The customer has access to his personal information. Orders received by that customer up to this point will be displayed. Until now, orders in progress have been displayed. Once the order has been completed, the order will be immediately shifted to the received order. Customers can update his or her information. Customers can log out at any time.</p>
 
-<h2>2.3 Operating Environment</h2>
+<h2>2.3 User Stories</h2>
+<p>
+
+1. As a user I might be a customer or a shop owner. 
+I'd like to register on the website. In order for me to be able to purchase and sell items.
+Confirmation/Acceptance:
+• To sign up, I need an email address, a first and last name, a phone number, and a password. 
+• After receiving administrative verification, my sign up procedure will be complete. 
+•
+2. As a user I am a customer. 
+I'd want to look for shops that are closer to me. As a result, I'll be able to purchase my products as soon 
+as feasible. 
+Confirmation/Acceptance: 
+• I am able to identify the store accessible in my region after joining up as a customer with my email 
+address and using the search shop option. 
+• I can see all of that shop's details here. 
+3. As a user I am a customer. 
+I want to give order and reviews. So that I may place essential orders and provide feedback on service. 
+Confirmation/Acceptance: 
+• I can see my nearby shop after joining up as a customer with a unique email. 
+• I may order things using the store id and then leave a review once I have them. 
+4. As a user I am a small Grocery Shop Owner. 
+I'd want to view and update the personal information for my shop. So that I can keep my customers 
+updated at all times. 
+Confirmation/Acceptance: 
+• After signing up as shop owner with an unique email, I can see my shop personal information and 
+easily update it daily. 
+• I can edit everything, including location, password, and grocery goods with prices, if I have the 
+right password confirmation. 
+5. As a user I am a Grocery Shop Owner.
+I want to see my shop’s current order request. So that, I can accept & cancel the request. 
+Confirmation/Acceptance: 
+• I can view all of my current order requests after joining up as a shop owner with my email. 
+• The customer will be notified if I confirm or cancel the request. 
+ Software Requirements Specifications for Online Grocery Shop 
+Page | 7 
+6. As a user I am a Grocery Shop Owner. 
+I'd want to see a record of all of my completed orders as well as customer bio data and reviews. 
+So that I am always up to date on the state of my order and the status of my customer. 
+Confirmation/Acceptance: 
+• Before delivery after joining up as a provider with a unique email. 
+• I can check my entire current order done list as well as customer relevant data. 
+7. As a user I am a Grocery Shop Owner. 
+I'd want to see the current order requests in my shop. As a result, I'll be able to accept or cancel the 
+request. 
+Confirmation/Acceptance: 
+• I can view all of my current order requests after joining up as a shop owner with my email. 
+• The customer will be notified if I confirm or cancel the request. 
+8. As a user I am an admin 
+I'd want to connect between provider and the customer. As a result, they should continue to use our 
+website. 
+Confirmation/Acceptance: 
+• Admins are assigned by the business owner and have access to the entire website via a user a 
+user email and password. 
+• Admin has access to everyone's profile information.
+
+</p>   
+
+<h2>2.4 Operating Environment</h2>
 <p>
 
  Operating environment for the online grocery shopping is listed below:
@@ -130,7 +189,7 @@ In this corona epidemic, we are constructing this web application to let people 
 
 </p>
 
-<h2>2.4 Constraints</h2>
+<h2>2.5 Constraints</h2>
 
 <p>
 
@@ -140,7 +199,7 @@ In this corona epidemic, we are constructing this web application to let people 
 
 </p>
 
-<h2>2.5 Assumptions</h2>
+<h2>2.6 Assumptions</h2>
 <p>
 As online grocery shopping will be a web-based platform, a good internet connection will be required   to use it. It will be presumed that the users have adequate internet access. Also, because smartphone access will be required, the user is presumed to be comfortable with smartphone usage. Users will be required to register using an email address; thus, it is assumed that they will do so. Because the user interface will be in Basic English, it is assumed that the user has a basic understanding of the language.
 
