@@ -120,7 +120,36 @@ First and foremost, the administrator will have complete control and knowledge o
 <p>
 In this corona epidemic, we are constructing this web application to let people conduct online grocery shopping without going out shopping, which will be fast and economical. First and foremost, customers should require the information before consuming anything from the system. Our Web application will include complete information on the product, including pricing, availability, and the actual store location. Searching for a Shop: Customers can search for a shop closer to them by entering their location. This will bring up all of the shop's details, including product availability. Customers can then place orders using their nearer shop personal id and product list. The customer has access to his personal information. Orders received by that customer up to this point will be displayed. Until now, orders in progress have been displayed. Once the order has been completed, the order will be immediately shifted to the received order. Customers can update his or her information. Customers can log out at any time.</p>
 
-<h2>2.3 User Stories</h2>
+
+<h2>2.4 Operating Environment</h2>
+<p>
+
+ Operating environment for the online grocery shopping is listed below:
+ 1. Database: MySQL.
+ 2. Operating system: Windows/ Linux/ MAC.
+ 3. Back-end: PHP
+ 4. Front-end: HTML, CSS, Bootstrap, and JavaScript 
+
+</p>
+
+<h2>2.5 Constraints</h2>
+
+<p>
+
+1.   We have two months to complete the assignment.
+2.   The PHP programming language will be used to create the web application.
+3.   The developed system must run on Windows, which is the client's operating system.
+
+</p>
+
+<h2>2.6 Assumptions</h2>
+<p>
+As online grocery shopping will be a web-based platform, a good internet connection will be required   to use it. It will be presumed that the users have adequate internet access. Also, because smartphone access will be required, the user is presumed to be comfortable with smartphone usage. Users will be required to register using an email address; thus, it is assumed that they will do so. Because the user interface will be in Basic English, it is assumed that the user has a basic understanding of the language.
+
+</p>
+
+<h1>3. Requirements</h1>
+<h1>3.1 Functional Requirements</h1>
 <p>
 
 <h3>1. As an user I might be a customer or a shop owner.</h3> 
@@ -176,96 +205,6 @@ user email and password.</br>
 
 </p>   
 
-<h2>2.4 Operating Environment</h2>
-<p>
-
- Operating environment for the online grocery shopping is listed below:
- 1. Database: MySQL.
- 2. Operating system: Windows/ Linux/ MAC.
- 3. Back-end: PHP
- 4. Front-end: HTML, CSS, Bootstrap, and JavaScript 
-
-</p>
-
-<h2>2.5 Constraints</h2>
-
-<p>
-
-1.   We have two months to complete the assignment.
-2.   The PHP programming language will be used to create the web application.
-3.   The developed system must run on Windows, which is the client's operating system.
-
-</p>
-
-<h2>2.6 Assumptions</h2>
-<p>
-As online grocery shopping will be a web-based platform, a good internet connection will be required   to use it. It will be presumed that the users have adequate internet access. Also, because smartphone access will be required, the user is presumed to be comfortable with smartphone usage. Users will be required to register using an email address; thus, it is assumed that they will do so. Because the user interface will be in Basic English, it is assumed that the user has a basic understanding of the language.
-
-</p>
-
-<h1>3. Requirements</h1>
-<h1>3.1 Functional Requirements</h1>
-<h2>3.1.1 User Registration</h2>
-<p>
-1. User as a Customer: Customers will have two options on the homepage: registration and login. Any customer who wishes to purchase a grocery product must first complete the registration process. Customers must give their first name, last name, email address, mobile number, user name, password, and confirm the password to complete the registration process. 
-       
-Confirmation: To authenticate the email, confirmation is necessary. If a customer provides a username or email address previously used by another customer, the customer must change it. If a customer successfully registered with valid information, the display message will be - Registration completed successfully. 
-
-The following error message will be displayed if valid information is not provided- 
- 
- 1. A user already takes the username.
-   2. The first name field is required.
-   3. Please enter a valid email.
-   4. The email field is required.
-   5. The password field is required.
-   6. The user name is required. 
- 
-If a customer attempts to log in after completing the registration process, the confirmation will include a valid password and username. The error message will be if valid information is not provided.
- 
-1. Invalid username, try again.
-2. Invalid password, try again.  
-
-2. User as a grocery shop owner: The alternatives are also available on the homepage for shop owners to register grocery shop. Shop owners must register in the same way as customers do.
- 
-3. User as an admin: To connect providers and customers, the administrator must also register. This web application allows the administrator to keep track of supplier and customer’s activity. 
-</p>
-
-<h2>3.1.2   Shop Registration and Shop page description</h2>
-<p>
-In the same way that customers need to register, shop owners must do so and need some valid information about grocery shops. The shop owner must enter the name of his shop, its address, phone number, and the categories of products available for purchase. Once the shop owner has completed the registration process, the shop owner needs to wait for access permission from an administrator. If the administrator authorizes access, the shop page will open with the information contained in the database. The shop owner can enter the product information, images, prices, and stock levels on the shop page. The shop owner can add several products to the database, and all of the information is saved. The shop owner can change or delete this information at any time. The owner will have to provide stock updates regularly. When a product's stock runs out, the system will display in the window that the product has been stocked out to the consumer. The customer will be able to see shop details and products on the shop page. When the shop owner logs in, his dashboard panel will display edit information, add product, modify a product, and remove product options.
-</p>
-    
-<h2>3.1.3 Product CRUD operation</h2>
-<p>       
-In this web application, the system is going to use a MySQL database. The four basic programming operations of RDBMS are create, read, update and delete. Manipulate, read, insert, delete, and update data in tables using CRUD operations. Crud operation will assist the shop owner in changing products, updating product pricing, updating a product, and deleting a product.
-
-</p>
-
-<h2>3.1.4 Grocery Shop Searching Nearby</h2>
- <p>        
-One of the advantages of online grocery shopping is locating essential daily groceries in a nearby superstore that will take less time to deliver for the service provider. Customers can find a shop closer to them by searching their location, and then they can access all of the shop's details.</p>
-
-
-
-
-<h2>3.1.5 Product Search</h2>
-  
-<p>
-There will be a search function on the homepage that allows the customer to find his preferred product and shop. The search function will take the user's input and filter out products for the customers to view. A product that is similar to the one customers are looking for will also be displayed. If a product is not available, a message such as "Product not found" will appear on the page.
-</p>
-
-<h2>3.1.6 Add product to the Shopping Cart and Wish List</h2>
- <p>
-Customers will find the desired product on the homepage. Customers can add the desired product to their shopping cart and purchase it after finding it. Customers who want to buy a product but cannot do so due to financial constraints can add the product to their wish list and purchase it later.</p>
-
-<h2>3.1.7 Customers Verification before Product Delivery</h2>
-<p>
-The owner of the shop will look for the customer's profile. Following the finding of the customer's profile, the store owner will send a verification email or phone call to the customer's phone number or email address. The transaction can be executed once the customer has been validated.</p>
-
-<h2>3.1.8 Admin Module</h2>
-<p>   
-Admin has access to all customer and shop transactions, profiles, reviews, and information. All of the functionality in this web-based application can be controlled by the administrator. Admin has the authority to eliminate any shops that are inconvenient or violate privacy and policy.</p>
-
 <h1>3.2 Non Functional Requirement</h1>
 
 <h2>3.2.1 Security Requirements</h2>
@@ -278,8 +217,6 @@ Security requirements of this web application system:
 3. Access control is a crucial part of data security since it determines who has access to and uses         system data and resources - displaying the appropriate content to the appropriate audience.
 </p>
  
-
-
 <h2>3.2.2 Performance Requirements</h2>
 <p>    
 How fast does the system react to user actions, and how long does a user have to wait for a particular process?
