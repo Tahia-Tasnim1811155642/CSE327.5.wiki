@@ -16,45 +16,48 @@ Date: 16/11/2021
 <pre>
 <h1>CONTENT</h1>
 <p>
-<b>Table of Contents</b>..............................................................................................................................2<br>
-1.      <b>Introduction</b>........... ...............................................................................................................3<br>
-1.1	Purpose................................................................................................................................3<br>
-1.2     Intended Audience......................................................................................................................3<br>
-1.3     Intended Use...........................................................................................................................3<br>
-1.4     Product Scope..........................................................................................................................4<br>
-1.5     Risk Definition........................................................................................................................4<br>
-1.6     References.............................................................................................................................4<br>
-2 .    <b>Overall Description</b>.....................................................................................................................5<br>
-2.1	User Classes and Characteristics.......................................................................................................5<br>
-2.2	User needs.............................................................................................................................5<br>
-2.3     User Stories...........................................................................................................................6<br>
-2.4	Operating Environment..................................................................................................................7<br>
-2.5     Constraints............................................................................................................................7<br>
-2.6	Assumptions............................................................................................................................8<br>
-3       <b>Requirements</b>...........................................................................................................................8<br>
-3.1	Functional Requirement.................................................................................................................8<br>
-3.1.1	User Registration......................................................................................................................8<br>
-3.1.2	Shop Registration and Shop page description............................................................................................9<br>
-3.1.3	Product CRUD operation.................................................................................................................9<br>
-3.1.4	Grocery Shop Searching Nearby..........................................................................................................9<br>
-3.1.5	Product Search.........................................................................................................................9<br>
-3.1.6	Add Product to the Shopping Cart and Wish List.........................................................................................9<br>
-3.1.7	Customers verification before Product Delivery........................................................................................10<br>
-3.1.8	Admin Module..........................................................................................................................10<br>
-3.2     <b>Non functional Requirements</b>...........................................................................................................10<br>
-3.2.1	Security Requirements.................................................................................................................10<br>
-3.2.2	Performance Requirements..............................................................................................................11<br>
-3.2.3	Ethical Requirements..................................................................................................................11<br>
-3.2.4	Error Handling........................................................................................................................11<br>
+<b>Table of Contents</b>..........................................................................................2<br>
+1.      <b>Introduction</b>........... ...........................................................................3<br>
+1.1	Purpose............................................................................................3<br>
+1.2     Intended Audience..................................................................................3<br>
+1.3     Intended Use.......................................................................................3<br>
+1.4     Product Scope......................................................................................4<br>
+1.5     Risk Definition....................................................................................4<br>
+1.6     References.........................................................................................4<br>
+2 .    <b>Overall Description</b>.................................................................................5<br>
+2.1	User Classes and Characteristics...................................................................5<br>
+2.2	User needs.........................................................................................5<br>
+2.3     User Stories.......................................................................................6<br>
+2.4	Operating Environment..............................................................................7<br>
+2.5     Constraints........................................................................................7<br>
+2.6	Assumptions........................................................................................8<br>
+3       <b>Requirements</b>.......................................................................................8<br>
+3.1	Functional Requirement.............................................................................8<br>
+3.1.1	User Registration..................................................................................8<br>
+3.1.2	Product Search.....................................................................................7<br>
+3.1.3	Add product to the shopping cart and view cart.....................................................7<br>
+3.1.4	Update Shopping Cart...............................................................................7<br>
+3.1.5	Add product to the Wishlist and View Wishlist......................................................8<br>
+3.1.6	Delete Wishlist Product............................................................................8<br>
+3.1.7	Place Order/Checkout...............................................................................8<br>
+3.1.8	Add and Update Product.............................................................................9<br>
+3.1.9   Delete Product.....................................................................................9<br>
+3.2.0   View Order details.................................................................................9<br>
+3.2.1   Update Order Status................................................................................10<br>
+3.2     <b>Non functional Requirements</b>........................................................................10<br>
+3.2.1	Security Requirements..............................................................................10<br>
+3.2.2	Performance Requirements...........................................................................10<br>
+3.2.3	Ethical Requirements...............................................................................10<br>
+3.2.4	Error Handling.....................................................................................11<br>
 </pre>
 </p>
 
 <h1>Chapter 1 </h1>
 <h1>Introduction</b>
-<p>How many calculations have to be reversed because of a lack of time? What you do not throw away one time becomes extremely valuable the next. The only way to meet everyday needs is to modify the way they change over time. Many of these calculations have been altered as a result of the coronavirus outbreak. As a result, demand for products at the top of the sales list in the internet market has plummeted, and stay in the middle row grocery products demand is at an all-time high. An online grocer is nothing more than a traditional supermarket or a grocery store that allows you to order online. Grocers' agendas are again dominated by online food retail, as more consumers turn to the Internet to purchase fresh foods and packaged goods. The providers use clever, customer-friendly techniques to "deliver the products".</p>
+<p align="justify">How many calculations have to be reversed because of a lack of time? What you do not throw away one time becomes extremely valuable the next. The only way to meet everyday needs is to modify the way they change over time. Many of these calculations have been altered as a result of the coronavirus outbreak. As a result, demand for products at the top of the sales list in the internet market has plummeted, and stay in the middle row grocery products demand is at an all-time high. An online grocer is nothing more than a traditional supermarket or a grocery store that allows you to order online. Grocers' agendas are again dominated by online food retail, as more consumers turn to the Internet to purchase fresh foods and packaged goods. The providers use clever, customer-friendly techniques to "deliver the products".</p>
 
 <h2>1.1 Purpose</h2>
-<p>Going to the grocery store can be a hassle, especially if you are short on time and can only go when everyone else is. The grocery shop aspect can eat up a lot of your day, leaving you with less time to do other things. The purpose of this web application is to connect suppliers and customers on a large platform so that providers can quickly grow their sales and customers can buy their desired goods from the comfort of their own homes, saving time and making life easier. Many market analysts believe that online grocery shopping is a good concept that will continue to gain traction. Each small business gets more recognition on a web-based marketplace than when operating alone, which means more opportunities to increase sales. Customers also desire a variety of options before purchasing a product and prefer to order from home. As a result, providers will be able to reach a more significant number of customers, and customers will be able to access many grocery stores from anywhere using this platform.</p>
+<p align="justify" margin-right="30px">Going to the grocery store can be a hassle, especially if you are short on time and can only go when everyone else is. The grocery shop aspect can eat up a lot of your day, leaving you with less time to do other things. The purpose of this web application is to connect customers on a large online platform so that customers can buy their desired goods from the comfort of their own homes, saving time and making life easier. Many market analysts believe that online grocery shopping is a good concept that will continue to gain traction. Each small business gets more recognition on a web-based marketplace than when operating alone, which means more opportunities to increase sales. Customers also desire a variety of options before purchasing a product and prefer to order from home. As a result, providers will be able to reach a more significant number of customers, and customers will be able to purchase products easily by using this platform.</p>
 
 <h2>1.2 Intended Audience</h2>
 <ul>
@@ -73,7 +76,7 @@ Date: 16/11/2021
 </ul>
 
 <h2>1.4 Product Scope</h2>
-<p>Online grocery shopping is an excellent solution to get the goods needed without going to the store. The products of several grocery stores will be available. Customers can log in, choose products and quantities, and then proceed to the order confirmation page. Following confirmation of the order, the grocery provider will receive an order notification and begin traveling to the customer's location with the grocery container. The method of payment will be online payment or cash on delivery. <br><br>
+<p align="justify">Online grocery shopping is an excellent solution to get the goods needed without going to the store. The products of the grocery stores will be available. Customers can log in, choose products and quantities, and then proceed to the order confirmation page. Following confirmation of the order, the grocery provider will receive an order notification and begin traveling to the customer's location with the grocery. The method of payment will be online payment or cash on delivery.</p><br>
   Benefits of this web application:
               
 1.	Customers will save time and have a more productive shopping experience.
@@ -99,26 +102,22 @@ Date: 16/11/2021
 <p>IEEE. IEEE Std 830-1998 IEEE Recommended Practice for Software Requirements Specifications. IEEE Computer Society, 1998.</p>
 
 
-<h1>Chapter 2<h1>
-<h1>Overall Description</h1>
-<h2>2.1 User Classes and Characteristics<h2>
+<h1>Chapter 2</h1>
+<h2>Overall Description</h2>
+<h2>2.1 User Classes and Characteristics</h2>
+<p align="justify">In the web application system, there will be two sorts of users:
 
-<p>
-In the web application system, there will be three sorts of users:
+ 1. Shop owner/Admin
+ 2. Customers.
 
- 1. Administrators,
- 2. Shop owners and
- 3. Customers.
-
-First and foremost, the administrator will have complete control and knowledge of the system. They can also add and remove products. The shop owner has access to the information about the shop and can edit it. The shop owner will be able to see the shop's current order requests and be able to accept or cancel them and view all order information. Customers can examine and update their personal information in addition to ordering grocery items online. They can see which orders are pending as well as those that have been received.
-
+</P>
+<p align="justify">First and foremost, the shop owner/admin will have complete control and knowledge of the system. Shop owner/admin can add, delete and update products. The shop owner has access to the information about the shop and can edit it. The shop owner will be able to see the shop's current order requests and be able to accept or cancel them and view all order information. Customers can examine and update their personal information in addition to ordering grocery items online. Customers can see his/her orders status whether orders are pending or have been received. Customers can make a product wish list for later purchases or if the product is out of stock.
 
 </p>
 
 
 <h2>2.2 User Needs<h2>
-<p>
-In this corona epidemic, we are constructing this web application to let people conduct online grocery shopping without going out shopping, which will be fast and economical. First and foremost, customers should require the information before consuming anything from the system. Our Web application will include complete information on the product, including pricing, availability, and the actual store location. Searching for a Shop: Customers can search for a shop closer to them by entering their location. This will bring up all of the shop's details, including product availability. Customers can then place orders using their nearer shop personal id and product list. The customer has access to his personal information. Orders received by that customer up to this point will be displayed. Until now, orders in progress have been displayed. Once the order has been completed, the order will be immediately shifted to the received order. Customers can update his or her information. Customers can log out at any time.</p>
+<p align="justify">In this corona epidemic, we are constructing this web application to let people conduct online grocery shopping without going out shopping, which will be fast and economical. First and foremost, customers should require the information before consuming anything from the system. Our Web application will include complete information on the product, including pricing, availability, and the store location and information. The customer has access to his personal information. Orders received by that customer up to this point will be displayed, orders in progress have been displayed. Once the order has been completed, the order will be immediately shifted to the received order. Customers can update his or her information. Customers can log out at any time.</p>
 
 
 <h2>2.4 Operating Environment</h2>
@@ -143,67 +142,164 @@ In this corona epidemic, we are constructing this web application to let people 
 </p>
 
 <h2>2.6 Assumptions</h2>
-<p>
-As online grocery shopping will be a web-based platform, a good internet connection will be required   to use it. It will be presumed that the users have adequate internet access. Also, because smartphone access will be required, the user is presumed to be comfortable with smartphone usage. Users will be required to register using an email address; thus, it is assumed that they will do so. Because the user interface will be in Basic English, it is assumed that the user has a basic understanding of the language.
-
-</p>
+<p align="justify">As online grocery shopping will be a web-based platform, a good internet connection will be required to use it. It will be presumed that the users have adequate internet access. Also, because smartphone access will be required, the user is presumed to be comfortable with smartphone usage. Users will be required to register using an email address; thus, it is assumed that they will do so. Because the user interface will be in Basic English, it is assumed that the user has a basic understanding of the language.</p>
 
 <h1>3. Requirements</h1>
 <h1>3.1 Functional Requirements</h1>
-<p>
+<h3>3.1.1 User Registration/Login</h3>
+<p><b>1. User as a Customer:</b> Customers will have two options on the homepage: registration and login. Any customer who wishes to purchase a grocery product must first complete the registration process.</p>
 
-<h3>1. As an user I might be a customer or a shop owner.</h3> 
-<br>I'd like to register on the website. In order for me to be able to purchase and sell items.</br>
-<br><B>Confirmation/Acceptance:</B> </br>
-<br>• To sign up, I need an email address, a first and last name, a phone number, and a password.</br> 
-<br>• After receiving administrative verification, my sign up procedure will be complete.</br> 
-<h3>2. As an user I am a customer.</h3> 
-<br>I'd want to look for shops that are closer to me. As a result, I'll be able to purchase my products as soon 
-as feasible.</br> 
-<br><B>Confirmation/Acceptance:</B></br> 
-<br>• I am able to identify the store accessible in my region after joining up as a customer with my email 
-address and using the search shop option.</br> 
-<br>• I can see all of that shop's details here.</br> 
-<h3>3. As an user I am a customer.</h3> 
-<br>I want to give order and reviews. So that I may place essential orders and provide feedback on service.</br> 
-<br><B>Confirmation/Acceptance:</B></br> 
-<br>• I can see my nearby shop after joining up as a customer with a unique email.</br> 
-<br>• I may order things using the store id and then leave a review once I have them.</br> 
-<h3>4. As an user I am a small Grocery Shop Owner.</h3> 
-<br>I'd want to view and update the personal information for my shop. So that I can keep my customers 
-updated at all times.</br> 
-<br><B>Confirmation/Acceptance:</B></br> 
-<br>• After signing up as shop owner with an unique email, I can see my shop personal information and 
-easily update it daily.</br> 
-<br>• I can edit everything, including location, password, and grocery goods with prices, if I have the 
-right password confirmation.</br> 
-<h3>5. As an user I am a Grocery Shop Owner.</h3>
-<br>I want to see my shop’s current order request. So that, I can accept & cancel the request.</br> 
-<br><B>Confirmation/Acceptance:</B></br> 
-<br>• I can view all of my current order requests after joining up as a shop owner with my email.</br> 
-<br>• The customer will be notified if I confirm or cancel the request.</br> 
-  
-<h3>6. As an user I am a Grocery Shop Owner.</h3> 
-<br>I'd want to see a record of all of my completed orders as well as customer bio data and reviews. 
-So that I am always up to date on the state of my order and the status of my customer.</br> 
-<br><B>Confirmation/Acceptance:</B></br> 
-<br>• Before delivery after joining up as a provider with a unique email.</br> 
-<br>• I can check my entire current order done list as well as customer relevant data.</br> 
-<h3>7. As an user I am a Grocery Shop Owner.</h3> 
-<br>I'd want to see the current order requests in my shop. As a result, I'll be able to accept or cancel the 
-request.</br> 
-<br><B>Confirmation/Acceptance:</B></br> 
-<br>• I can view all of my current order requests after joining up as a shop owner with my email.</br> 
-<br>• The customer will be notified if I confirm or cancel the request.</br> 
-<h3>8. As an user I am an admin.</h3> 
-<br>I'd want to connect between provider and the customer. As a result, they should continue to use our 
-website.</br> 
-<br><B>Confirmation/Acceptance:</B></br> 
-<br>• Admins are assigned by the business owner and have access to the entire website via a user a 
-user email and password.</br> 
-<br>• Admin has access to everyone's profile information.</br>
+<h3>Confirmation:</h3>
+   <ul>
+       <li>To register, customers need an email address, customers name, password and confirmation password.</li>
+       <li>After providing the information of registration, customers will get a confirmation message.</li>
+       <li>Customers will be able to log in and log out of the system.</li>
+       <li>User as Shop owner/Admin: To connect with customers, Admin also needs to register. </li>
+   </ul>
 
-</p>   
+<p><b>2.User as Shop owner/Admin:</b>To connect with customers, Admin also need to register.</p>
+ 
+<h3>Confirmation:</h3>
+   <ul>
+        <li>To register, Admin needs an email address, user name, password, and confirmation password. </li>
+        <li>After providing the information of registration, Admin will get a confirmation message.</li>
+        <li>Admin will be able to log in and log out of the system. </li>
+   </ul>
+
+   
+
+<h3>3.1.2 Product Search</h3>
+
+<p>There will be a search function on the homepage that allows the customer to find his preferred product.</p>
+
+<h3>Confirmation:</h3>
+   <ul>
+       <li>After signing up as a customer, or a visitor without signing up, users will find a search option.</li>
+       <li>Customer needs to type the valid product name and press the search button to search product.</li>
+       <li>Customers will be able to see search products.</li>
+       <li>If the product is not found, no product found confirmation message will show.</li>
+   </ul>
+
+<h3>3.1.3 Add product to the Shopping Cart and View Cart</h3>
+ 
+<p>Customers will find the desired product on the homepage. Customers can add the desired product to their shopping cart and purchase it after finding it.</p>
+<h3>Confirmation:</h3>
+ 
+ <ul>
+    <li>After signing up as a customer, or a visitor without signing up, customers/visitors will find a search option to find products or users will find  products from the shop.</li>
+    <li>After selecting the products, users need to press Add to cart button.</li>
+    <li>If the product is added to the shopping cart, a confirmation success message will display.</li>
+    <li>Customers will be able to view the shopping cart.</li>
+ </ul>
+
+<h3>3.1.4 Update Shopping Cart</h3>
+
+<p>Before checkout, a customer can update his/her shopping cart. A customer can increase or decrease product quantity, delete product from the shopping cart. So that, customers can find better flexibility and get their desired product.</p>
+
+<h3>Confirmation:</h3>
+<ul>
+     <li> After adding a product to the shopping cart, customers need to press the increment or decrement button to increase or decrease product quantity.</li>
+     <li>Quantity increase or decrease (success), the change of quantity will display.</li>
+     <li>After adding a product to the shopping cart, customers need to press the delete button to delete a product from the shopping cart. </li>
+     <li>Deleted (success), product deleted confirmation message will display.</li>
+</ul>
+
+<h3>3.1.5 Add product to the Wishlist and View Wishlist</h3>
+<p>Customers who want to buy a product but cannot do so due to out-of-stock or financial constraints can add the product to their wish list and purchase it later.</p>
+
+<h3>Confirmation:</h3>
+<ul>
+    <li>After signing up as a customer, or a visitor without signing up, customers/visitors will find a search option to find products or users will find products from the shop.</li>
+    <li>After selecting the products, users need to press Add to wishlist button.</li>
+    <li>If the product is added to the wishlist, a confirmation success message will display.</li>
+    <li>Customers will be able to view the wishlist.</li>
+</ul>
+
+
+<h3>3.1.6 Delete Wishlist Product</h3>
+
+<p>A customer can delete his/her wishlist product, according to their desired product.</p>
+
+<h3>Confirmation:</h3>
+<ul>
+ <li>After adding a product to the wishlist, customers need to press the delete button to delete a product from the wishlist.</li> 
+
+ <li>Deleted (success) - product deleted from wishlist confirmation message will display.</li>
+
+<li>Customers will be able to see new view new wishlist.</li>
+</ul>
+
+
+<h3>3.1.7 Place Order/Checkout</h3>
+
+<p>A customer can place an order after confirmation of adding to the product to the shopping cart.</p>
+
+<h3>Confirmation:</h3>
+
+<ul>
+<li>To place an order/Checkout, a customer needs to register and login confirmation.</li>
+
+<li>To place an order/Checkout, a customer need to provide billing details to place an order.</li>
+
+<li>After placing an order, confirmation message will display.</li>
+</ul>
+
+<h3>3.1.8 Add and Update Product</h3>
+
+<p>This feature is available only for the admin. Only the admin can add products and update details of the product in the database.</p>
+
+<h3>Confirmation:</h3>
+<ul>
+<li>An Admin need to registration and login to the admin dashboard.</li>
+
+<li>To add a product, an admin needs to click add product button and fill out product details.</li>
+
+<li>Product Add (Success) – “Product is added successfully”. Product Add (Fail) – “Product is not added”.</li>
+
+<li>To update a product, an admin needs to click the update product button and update product details.</li>
+
+<li>Product Update (Success) – “Product is updated successfully”. Product Update (Fail) – “Product is not updated”.</li>
+</ul>
+
+
+<h3>3.1.9 Delete Product</h3>
+
+<h3>Confirmation:</h3>
+<p>This feature is available only for the admin. Only the admin can delete products from the database.</p>
+<ul>
+<li>An Admin needs to register and log in to the admin dashboard.</li>
+
+<li>To delete a product, an admin needs to click the delete button.</li>
+
+<li>Deleted (Success) – “Product is deleted successfully”.</li> 
+</ul>
+
+<h3>3.2.0 View Order details</h3>
+
+<p>This feature is available only for the admin. Only the admin can view order details from the database.</p>
+
+<h3>Confirmation:</h3>
+<ul>
+ <li>An Admin needs to register and log in to the admin dashboard.</li>
+ <li>To view order details, an admin needs to click the view orders button to initiate view order tables.</li>
+ <li>Admin will be able to see view order details.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
 
 <h1>3.2 Non Functional Requirement</h1>
 
@@ -218,16 +314,13 @@ Security requirements of this web application system:
 </p>
  
 <h2>3.2.2 Performance Requirements</h2>
-<p>    
-How fast does the system react to user actions, and how long does a user have to wait for a particular process?
-
-The answer to this question determined how fast the system is. The system must not work automatically. Accumulate a large number of users. Any interaction response must appear on the screen within 3 seconds.</p>
+<p align="justify">How fast does the system react to user actions, and how long does a user have to wait for a particular process?The answer to this question determined how fast the system is. The system must not work automatically. Accumulate a large number of users. Any interaction response must appear on the screen within 3 seconds.</p>
 
 <h2>3.2.3 Ethical Requirements</h2>
 <p>
 Ethical requirements of the system:
             
-1.	Providing equal and fair opportunities for all shop owners to promote and sell their wares.
+1.	Providing equal and fair prices for all customers.
 2.	Providing customers with the points they deserve.
 3.	Customer purchase history is kept private.
 </p>
