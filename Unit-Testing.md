@@ -12,4 +12,12 @@ For more click this <a href="https://zoomadmin.com/HowToInstall/UbuntuPackage/ph
 <li>Go to the test file directory and run the test file with the following command: "$ phpunit —verbose test.php," where test is the file name. The function testing result will then tell you whether the function is working properly or not.</li>
 </ol>
 
+<h1>Install PHPUnit with Composer</h1>
+<p>Install PHP on your computer.Download the <a href="https://getcomposer.org/Composer-Setup.exe">latest version of Composer.</a></p>
+<p>Easiest way to install phpunit via composer is to run from project root.</p>
+<p>$ composer require phpunit/phpunit</p>
+<h1>Unit Testing Sample</h1>
+
+![](https://github.com/Tahia-Tasnim1811155642/CSE327.5/blob/Moshiure-Rahman-1812802042/Registration_Test.png)
+
 
