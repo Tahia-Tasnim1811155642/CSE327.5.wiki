@@ -24,32 +24,27 @@
 </thead>
 <tbody> 
       <tr>
-          <td align="left">Coding for "Sign Up" function</td>
+          <td align="left">Coding for "Registration" function</td>
           <td align="center">SK</td>
           <td align="center">02/01/2022</td>
       </tr> 
       <tr>
-          <td align="left">Coding for “Sign In" function</td>
+          <td align="left">Coding for “Login" function</td>
           <td align="center">TT</td>
           <td align="center">02/01/2022</td>
       </tr>  
        <tr>
-          <td align="left">Coding for "Home Page" UI</td>
+          <td align="left">Coding for "Product Search" functionality</td>
           <td align="center">TT</td>
           <td align="center">02/01/2022</td>
       </tr>
       <tr>
-          <td align="left">Coding for “Shop Owner Pages” functionality</td>
-          <td align="center">MR, MS</td>
-          <td align="center">02/01/2022</td>
-      </tr>
-      <tr>
-          <td align="left">Coding for “Product Pages” UI</td>
+          <td align="left">Coding for “Product  Sorting” functionality</td>
           <td align="center">SK</td>
           <td align="center">02/01/2022</td>
       </tr>
       <tr>
-          <td align="left">Coding for “Product Search” function</td>
+          <td align="left">Coding for “Wishlist” function</td>
           <td align="center">MS</td>
           <td align="center">02/01/2022</td>
       </tr>
