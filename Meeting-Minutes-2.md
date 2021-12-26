@@ -53,11 +53,6 @@
           <td align="center">30/11/2021</td>
       </tr>
       <tr>
-          <td align="left">Create a drafts Ul Design for “Shop Owner Pages” use case</td>
-          <td align="center">MR, MS</td>
-          <td align="center">30/11/2021</td>
-      </tr>
-      <tr>
           <td align="left">Create a drafts Ul Design for “Product Pages” use case</td>
           <td align="center">SK</td>
           <td align="center">30/11/2021</td>
