@@ -1,6 +1,6 @@
 <h1>Use Case Details</h1>
 <h1>Title: Registration and login </h1>
-<h3>Actor: Customer, Provider, System</h3>
+<h3>Actor: Customers, Admin</h3>
 <h3>Scenario:</h3>
 <ol>
      <li>Users need to register first with a personal email and password.</li>
@@ -34,41 +34,9 @@
     <li>No database connection.</li>
 </ol>
 
-<h1>Title: Search Shop</h1>
-<h3>Actor: Customer, Admin</h3>
-<h3>Scenario:</h3>
-
-<ol>
-    <li>In the web page user will be able to see an option for searching shop in their area.</li>
-    <li>The shop list contains all information of shops including shop codes</li>
-    <li>Users can give orders using that shop code.</li>
-</ol>
-
-<h3>Precondition:</h3>
-<ol>
-    <li>Users can read and write English.</li>
-    <li>Users have devices that support internet service.</li>
-    <li>Users have internet connection.</li>
-    <li>Users are familiar with web browsing and can interact with website.</li>
-</ol>
-
-<h3>Postcondition:</h3>
-<ol>
-    <li>Successful: Users can find shops available in their area and all information of that shop in the shop list</li>
-    <li>Unsuccessful: User can’t access to the shop list not can find shops available in that area</li>
-    <li>Exception: Reload the page or stay on the same page in case of an error.</li>
-</ol>
-
-<h3>Exception:</h3>
-<ol>
-    <li>Too many server request is not controllable for the server.</li>
-    <li>Too much user at a same time can cause server traffic.</li>
-    <li>User Input error.</li>
-    <li>No database connection.</li>
-</ol>
 
 <h1>Title: View Product</h1>
-<h3>Actor: Customer, Provider, System</h3>
+<h3>Actor: Customer, Admin</h3>
 <h3>Scenario:</h3>
 <ol>
     <li>Users need to register first with a personal email and password.</li>
@@ -266,23 +234,23 @@
 </ol>
 
 <h1>Title: Check receive orders</h1>
-<h3>Actor: Admin, Customer, Provider</h3>
+<h3>Actor: Admin</h3>
 <h3>Scenario:</h3>
 <ol>
-     <li>Users can check receive orders.</li>
+     <li>Admin can check receive orders.</li>
 </ol>
 
 <h3>Precondition:</h3>
 <ol>
-     <li>Users must be logged in to the web application.</li>
-     <li>Users must be on the page.</li>
-     <li>Users have internet connection.</li> 
-     <li>Users are familiar with web browsing and can interact with website.</li>
+     <li>Admin must be logged in to the web application.</li>
+     <li>Admin must be on the page.</li>
+     <li>Admin have internet connection.</li> 
+     <li>Admin are familiar with web browsing and can interact with website.</li>
 </ol>
 <h3>Postcondition:</h3>
 <ol>
-     <li>Successful: Users can check receive orders</li>
-     <li>Unsuccessful: Due to server problem the users can’t check running orders</li>
+     <li>Successful: Admin can check receive orders</li>
+     <li>Unsuccessful: Due to server problem the admin can’t check running orders</li>
      <li>Exception: Stay on the same page.</li>
 </ol>
 
@@ -295,10 +263,10 @@
 </ol>
 
 <h1>Title: Check Orders Status</h1>
-<h3>Actor: Admin, Customer, Provider</h3>
+<h3>Actor: Admin, Customer</h3>
 <h3>Scenario:</h3>
 <ol>
-    <li>Customer & provider can see his/her order status list.</li>
+    <li>Customer & admin can see his/her order status list.</li>
     <li>For admin, they can get access to see all the done order list of this server.</li>
     <li>Admin, provider can see all the order related information.</li>
 </ol>
@@ -327,12 +295,12 @@
 </ol>
 
 <h1>Title: Check personal Information</h1> 
-<h3>Actor: User (Admin, Customer, Provider)</h3>
+<h3>Actor: Users(Admin, Customer)</h3>
 <h3>Scenario:</h3>
 <ol>
-     <li>User can get his/her personal information.</li>
+     <li>Users can get his/her personal information.</li>
      <li>Admin can also get own and other personal information.</li>
-     <li>User have to log into the system.</li>
+     <li>Users have to log into the system.</li>
      <li>Users need to navigate the profile info page.</li> 
 </ol>
 
@@ -360,7 +328,7 @@
 </ol>
 
 <h1>Title: Update Personal Information</h1>
-<h3>Actor: User (Admin, Customer, Provider)</h3>
+<h3>Actor: Users (Admin, Customer)</h3>
 <h3>Scenario:</h3>
 <ol>
      <li>User can update his/her personal information.</li>
@@ -423,17 +391,17 @@
 </ol>
 
 <h1>Title: Payment</h1> 
-<h3>Actor: Admin, Customer, Provider</h3> 
+<h3>Actor: Admin</h3> 
 <h3>Scenario:</h3>
 <ol>
-    <li>Provider and admin can view all order request according to customers need.</li>
-    <li>User can accept order request.</li>
-    <li>Then they can contact with their clients for completing payment.</li>
+    <li>Admin can view all order request according to customers need.</li>
+    <li>Admin can accept order request.</li>
+    <li>Then admin can contact with their clients for completing payment.</li>
 </ol>
 
 <h3>Precondition:</h3>
 <ol>
-     <li>Provider and seller have to register to the system</li>
+     <li>Customer and admin have to register to the system</li>
      <li>Admin has to log into their account to receive the request.</li>
      <li>Admin has to accept the request, able to contact to the provider.</li>
 </ol>
