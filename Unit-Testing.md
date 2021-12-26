@@ -16,6 +16,7 @@ For more click this <a href="https://zoomadmin.com/HowToInstall/UbuntuPackage/ph
 <p>Install PHP on your computer.Download the <a href="https://getcomposer.org/Composer-Setup.exe">latest version of Composer.</a></p>
 <p>Easiest way to install phpunit via composer is to run from project root.</p>
 <p>$ composer require phpunit/phpunit</p>
+<p>Check PHPUnit version ---[  ./vendor/bin/phpunit --version ]</p>
 <h1>Unit Testing Sample</h1>
 
 ![](https://github.com/Tahia-Tasnim1811155642/CSE327.5/blob/Moshiure-Rahman-1812802042/Registration_Test.png)
