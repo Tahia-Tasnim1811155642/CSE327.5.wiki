@@ -1,7 +1,7 @@
 <br>
-<b>Date/Location:</b> 06-Nov-2021, Google Meet <br>
-<b>Attendees:</b>  Moshiure-Rahman (MR), Sadia Khan (SK), Tahia Tasnim (TT), Mushfiqur Rahman (MS) <br>
-<b>Start Time:</b> 7.00pm <br>
+<b>Date/Location:</b> 06-Nov-2021, Google Meet<br>
+<b>Attendees:</b>  Moshiure-Rahman (MR), Sadia Khan (SK), Tahia Tasnim (TT), Mushfiqur Rahman (MS)<br>
+<b>Start Time:</b> 7.00pm<br>
 <b>End Time:</b> 9.00pm<br>
 
 <h1>Decisions</h1>
