@@ -2,7 +2,7 @@
 <p>PhpDocumentor is a PHP-based open-source documentation tool.Based on PHPDoc-formatted comments and the structure of the source code itself, it automatically parses PHP source code and provides legible API and source code documentation.Both object-oriented and procedural code can be documented using it.</p>
 <h1>Installing process</h1>
 <p>1. It would be quite simple to install PhpDocumentor on Ubuntu if you were using Windows.
-So, here is the Ubuntu installation link for Windows.</p>
+So,here is the Ubuntu installation link for Windows.</p>
 <p>Here is the link <a href="https://www.youtube.com/watch?v=X-DHaQLrBi8">Click Here</a></p>
 
 <p>2. Then, on Ubuntu, install PHP.So, here is the link to install PHP on Ubutu.</p>
