@@ -55,12 +55,12 @@
       </tr> 
       <tr>
           <td align="left">Coding for "Checkout Page" functionality</td>
-          <td align="center">TT</td>
+          <td align="center">MS</td>
           <td align="center">02/01/2022</td>
       </tr> 
       <tr>
           <td align="left">Coding for “Admin Module Pages” functionality</td>
-          <td align="center">SK,TT, MS, MR</td>
+          <td align="center">MR</td>
           <td align="center">02/01/2022</td>
       </tr>        
 </tbody>
