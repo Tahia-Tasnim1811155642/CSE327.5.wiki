@@ -1,5 +1,5 @@
 <h1>Use Case Details</h1>
-<h1>Title: Registration and login </h1>
+<h1>Title: Registration and login</h1>
 <h3>Actor: Customers, Admin</h3>
 <h3>Scenario:</h3>
 <ol>
