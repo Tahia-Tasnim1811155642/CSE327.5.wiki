@@ -30,7 +30,7 @@
       </tr> 
       <tr>
           <td align="left">Coding for “Login" function</td>
-          <td align="center">TT</td>
+          <td align="center">SK</td>
           <td align="center">02/01/2022</td>
       </tr>  
        <tr>
@@ -40,7 +40,7 @@
       </tr>
       <tr>
           <td align="left">Coding for “Product  Sorting” functionality</td>
-          <td align="center">SK</td>
+          <td align="center">TT</td>
           <td align="center">02/01/2022</td>
       </tr>
       <tr>
