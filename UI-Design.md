@@ -25,7 +25,7 @@
 
 <h2>Admin Dashboard</h2>
 
-![](https://github.com/Tahia-Tasnim1811155642/CSE327.5/blob/main/admin%20dashboard%20page.jpeg)
+![](https://github.com/Tahia-Tasnim1811155642/CSE327.5/blob/main/Admin_Dashboard.jpg)
 
 <h2>Update Product Details</h2>
 
